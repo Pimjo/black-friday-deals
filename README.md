@@ -4,7 +4,7 @@ The ultimate **Black Friday** and **Cyber Monday 2026** deals list for **AI tool
 
 Deals are **submitted by makers and the community and reviewed** before they go live, with the coupon code and dates in one place.
 
-> **Total Deals Count**: 399+ · Have a deal? [Add it here](#how-to-contribute)
+> **Total Deals Count**: 401+ · Have a deal? [Add it here](#how-to-contribute)
 
 **Jump to:** [🤖 AI Tools](#ai-tools) · [🎨 UI Kits & Templates](#ui-kits-templates) · [🛠️ Dev Tools & SaaS](#dev-tools-saas) · [🖋️ Design & Icons](#design-icons) · [🌐 Hosting](#hosting-domains) · [📈 Marketing & SEO](#marketing-seo) · [🧩 Productivity & Apps](#productivity) · [📚 Books & Courses](#books-courses) · [⚙️ NoCode](#nocode) · [🗞️ Communities](#communities-newsletters) · [🧱 Other](#other-resources)
 
@@ -224,7 +224,7 @@ Deals are **submitted by makers and the community and reviewed** before they go 
 | [**APXY**](https://apxy.dev/?utm_source=github&utm_medium=bf_list&utm_campaign=bfcm2026) | Local HTTP/HTTPS debugging proxy with a CLI and MCP server, so coding agents (Claude Code, Cursor, Codex) can check the real requests their code sends. Also mock, replay and diff requests. Free tier with every feature. macOS & Linux. | **30% OFF** APXY Pro, one-time for 3 devices, $99 → $69.30 (Coupon: `APXY2026`) | Now – limited time |
 | [**Bordfeed**](https://bordfeed.com/black-friday) | Job data API for agents and builders: 500k+ live jobs from company hiring pages, refreshed nightly. Get them by REST API, webhooks, email digest or MCP for ChatGPT and Claude. | 50% OFF your first 3 months on any plan, Pro $79 → $39.50/mo, new subscriptions (Coupon: `BFCM50`) | Nov 27 – Dec 4, 2026 |
 | [**OpenComputer**](https://opencomputer.dev/blog/black-friday-2026/) | Open-source cloud coding agent, an alternative to Devin and Codex cloud. Mention @Computer in Slack with a task; it works in its own cloud computer and opens a PR. Self-host free or use the hosted plans. | **50% OFF** Pro and Max with double the work minutes, no code needed: Pro $20 → $10/mo (4,000 min), Max $200 → $100/mo (50,000 min). First 50 workspaces keep it 12 months, then 3 months | Nov 27 – Nov 30, 2026 |
-| [**AdverseMonitor**](https://adversemonitor.com/black-friday) | Alerts security teams when ransomware leak sites or Telegram posts name a monitored domain. | 40–60% off the first year for new annual subscribers, applied automatically. | Through Jan 1, 2027 (UTC) |
+| [**AdverseMonitor**](https://adversemonitor.com/black-friday) | Alerts security teams when ransomware leak sites or Telegram posts name a monitored domain. | 40–60% OFF the first year of yearly plans: Analyst $390 → $234, MSSP Starter $1,290 → $645, MSSP Pro $3,490 → $1,396; auto-applied, no code | Now – Jan 1, 2027 |
 
 ---
 
@@ -462,7 +462,7 @@ Deals are **submitted by makers and the community and reviewed** before they go 
 | [**Ghost**](https://ghostformac.com/black-friday?ref=bf-pimjo) | Mac app: say one sentence and Ghost takes over your Mac to do the whole task across your apps, and writes as you. | 60% OFF the license, $99 once (was $249), no code needed; plus an AI plan from $19/mo | Nov 27 – Dec 1, 2026 |
 | [**Zhenzhu**](https://zhenzhu.app/?utm_source=bf2026-pimjo#pricing) | Offline Chinese & Japanese pop-up dictionary, Apple Vision screen OCR, and one-click Anki sentence mining for macOS. | **69% OFF** Pro lifetime (~~$29~~ **$9** one-time for 3 Macs and all updates, code `BF2026`) | Nov 22 – Dec 1, 2026 |
 | [**Squish**](https://apps.apple.com/app/apple-store/id6826825259?pt=129674688&ct=bf-pimjo&mt=8) | Shrinks PDFs, scans and photos on iPhone and iPad to the exact size an upload form asks for (2 MB, 500 KB or any number) and keeps them readable. Everything stays on the device: no account, no uploads, no tracking. | **40% OFF** Squish Pro, one-time purchase: $4.99 → $2.99; Squish Pro Family $8.99 → $4.99 (US App Store; local prices vary), no code needed | Nov 26 – Dec 3, 2026 |
-| [**Screen Charm**](https://screencharm.com) | Mac screen recorder with auto-zoom on clicks, smooth cursor, auto captions, vertical exports and 4K export. One-time purchase, lifetime license. | 39% OFF the $79 lifetime deal (~$49; regular $149), auto-applied, no code needed | Nov 27 – Dec 1, 2026 |
+| [**Screen Charm**](https://screencharm.com/black-friday) | Mac screen recorder with auto-zoom on clicks, smooth cursor, auto captions, vertical exports and 4K export. One-time purchase, lifetime license. | 38% OFF the lifetime license, $79 → $49 one-time (code `BLACKFRIDAY2026`) | Now – Nov 30, 2026 |
 
 ---
 
