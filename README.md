@@ -457,6 +457,7 @@ Deals are **submitted by makers and the community and reviewed** before they go 
 | [**Aloud**](https://aloudapp.app/black-friday/) | Native macOS app that reads selected text, PDFs, screenshots and web articles out loud, with on-device voices. One-time purchase. | **30% OFF** with code `BF30`: ~~$19~~ **$13.30** one-time | Nov 27, 2026 – Dec 1, 2026 |
 | [**Exhibit**](https://chatexhibit.me) | Native macOS app that exports iMessage, WhatsApp, Signal and more to one court-ready PDF. One-time purchase. | **30% OFF** with code `EXHIBITBF30`: Personal ~~$19.99~~ **$13.99**, Firm ~~$59~~ **$41.30** one-time | Nov 27, 2026 – Dec 1, 2026 |
 | [**Ghost**](https://ghostformac.com/black-friday?ref=bf-pimjo) | Mac app: say one sentence and Ghost takes over your Mac to do the whole task across your apps, and writes as you. | 60% OFF the license, $99 once (was $249), no code needed; plus an AI plan from $19/mo | Nov 27 – Dec 1, 2026 |
+| [**Zhenzhu**](https://zhenzhu.app/?utm_source=bf2026-pimjo#pricing) | Offline Chinese & Japanese pop-up dictionary, Apple Vision screen OCR, and one-click Anki sentence mining for macOS. | **69% OFF** Pro lifetime (~~$29~~ **$9** one-time for 3 Macs and all updates, code `BF2026`) | Nov 22 – Dec 1, 2026 |
 
 ---
 
