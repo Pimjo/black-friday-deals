@@ -219,6 +219,7 @@ Deals are **submitted by makers and the community and reviewed** before they go 
 | [**1DevTool**](https://1devtool.com/pricing) | Desktop workbench that runs Claude Code, Codex and other coding agents side by side, with a browser, database client and git built in. Mac, Windows and Linux. | **50% OFF** the one-time Pro licence, $29 → $14.50 (Coupon: `BFDEALS50`) | Until Nov 29, 2026 |
 | [**Exit Loop**](https://www.exitloop.app/black-friday) | Cancel flows and failed-payment recovery for SaaS companies that bill with Stripe. Asks why a subscriber cancels and shows one relevant offer. | 50% OFF the first year of the yearly plan, $149 → $74.50 (Coupon: `BLACKFRIDAY50`) | Nov 26 – Dec 1, 2026 |
 | [**DASH**](https://dashcanvas.dev/?utm_source=github&utm_medium=deal-list&utm_campaign=bf&utm_content=pimjo) | Desktop canvas for Windows and Mac that runs Claude Code, Codex, Cursor and Gemini CLI agents side by side on your own subscriptions. | 40% OFF the one-time licence, $49.99 → $29.99 (Coupon: `BLACKFRIDAY`) | Nov 27 – Nov 30, 2026 |
+| [**APXY**](https://apxy.dev/?utm_source=github&utm_medium=bf_list&utm_campaign=bfcm2026) | Local HTTP/HTTPS debugging proxy with a CLI and MCP server, so coding agents (Claude Code, Cursor, Codex) can check the real requests their code sends. Also mock, replay and diff requests. Free tier with every feature. macOS & Linux. | **30% OFF** APXY Pro, one-time for 3 devices, $99 → $69.30 (Coupon: `APXY2026`) | Limited time |
 
 ---
 
