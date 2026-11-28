@@ -458,6 +458,7 @@ Deals are **submitted by makers and the community and reviewed** before they go 
 | [**Exhibit**](https://chatexhibit.me) | Native macOS app that exports iMessage, WhatsApp, Signal and more to one court-ready PDF. One-time purchase. | **30% OFF** with code `EXHIBITBF30`: Personal ~~$19.99~~ **$13.99**, Firm ~~$59~~ **$41.30** one-time | Nov 27, 2026 – Dec 1, 2026 |
 | [**Ghost**](https://ghostformac.com/black-friday?ref=bf-pimjo) | Mac app: say one sentence and Ghost takes over your Mac to do the whole task across your apps, and writes as you. | 60% OFF the license, $99 once (was $249), no code needed; plus an AI plan from $19/mo | Nov 27 – Dec 1, 2026 |
 | [**Zhenzhu**](https://zhenzhu.app/?utm_source=bf2026-pimjo#pricing) | Offline Chinese & Japanese pop-up dictionary, Apple Vision screen OCR, and one-click Anki sentence mining for macOS. | **69% OFF** Pro lifetime (~~$29~~ **$9** one-time for 3 Macs and all updates, code `BF2026`) | Nov 22 – Dec 1, 2026 |
+| [**Squish**](https://apps.apple.com/app/apple-store/id6826825259?pt=129674688&ct=bf-pimjo&mt=8) | Shrinks PDFs, scans and photos on iPhone and iPad to the exact size an upload form asks for (2 MB, 500 KB or any number) and keeps them readable. Everything stays on the device: no account, no uploads, no tracking. | **40% OFF** Squish Pro, one-time purchase: $4.99 → $2.99; Squish Pro Family $8.99 → $4.99 (US App Store; local prices vary), no code needed | Nov 26 – Dec 3, 2026 |
 
 ---
 
