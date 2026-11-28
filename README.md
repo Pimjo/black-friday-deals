@@ -454,6 +454,7 @@ Deals are **submitted by makers and the community and reviewed** before they go 
 | [**Channel Surfer**](https://channelsurfer.tv/upgrade/?code=BLACKFRIDAY50) | Turn YouTube into a TV guide and flip through channels like cable. | 50% off Supporter Monthly: US$4.50/month for six months, then US$9/month. For accounts without an active paid subscription (Coupon: `BLACKFRIDAY50`) | Nov 27 – Nov 30, 2026 |
 | [**PixaFind**](https://pixafind.com/?utm_source=pimjo#pricing) | Search the files on your PC by describing them: "dog on the beach" finds the photo, "my rent contract" finds the PDF. Local AI runs on your computer, so files never leave it and search works offline. Windows, Mac and Linux, free for one folder. | **50% OFF** the first payment, no code needed, auto-applied at checkout: Lifetime ~~$249~~ **$124.50**, Pro yearly ~~$96~~ **$48** for the first year, Pro monthly ~~$12~~ **$6** for the first month | Nov 27 – Nov 30, 2026 (ends 23:59 PT) |
 | [**Aloud**](https://aloudapp.app/black-friday/) | Native macOS app that reads selected text, PDFs, screenshots and web articles out loud, with on-device voices. One-time purchase. | **30% OFF** with code `BF30`: ~~$19~~ **$13.30** one-time | Nov 27, 2026 – Dec 1, 2026 |
+| [**Exhibit**](https://chatexhibit.me) | Native macOS app that exports iMessage, WhatsApp, Signal and more to one court-ready PDF. One-time purchase. | **30% OFF** with code `EXHIBITBF30`: Personal ~~$19.99~~ **$13.99**, Firm ~~$59~~ **$41.30** one-time | Nov 27, 2026 – Dec 1, 2026 |
 
 ---
 
