@@ -4,7 +4,7 @@ The ultimate **Black Friday** and **Cyber Monday 2026** deals list for **AI tool
 
 Deals are **submitted by makers and the community and reviewed** before they go live, with the coupon code and dates in one place.
 
-> **Total Deals Count**: 401+ · Have a deal? [Add it here](#how-to-contribute)
+> **Total Deals Count**: 403+ · Have a deal? [Add it here](#how-to-contribute)
 
 **Jump to:** [🤖 AI Tools](#ai-tools) · [🎨 UI Kits & Templates](#ui-kits-templates) · [🛠️ Dev Tools & SaaS](#dev-tools-saas) · [🖋️ Design & Icons](#design-icons) · [🌐 Hosting](#hosting-domains) · [📈 Marketing & SEO](#marketing-seo) · [🧩 Productivity & Apps](#productivity) · [📚 Books & Courses](#books-courses) · [⚙️ NoCode](#nocode) · [🗞️ Communities](#communities-newsletters) · [🧱 Other](#other-resources)
 
@@ -100,7 +100,7 @@ Deals are **submitted by makers and the community and reviewed** before they go 
 | [**Thastock**](https://thastock.com/black-friday) | AI second opinion on any US stock: the strongest bull case, the strongest bear case and a verdict with a confidence score, backed by live data. Free plan available. | $5/month for life on Pro instead of $9, 44% OFF (no code needed) | Nov 26 – Nov 30, 2026 |
 | [**Elaichi**](https://elaichi.ai/pricing/?utm_source=pimjo&utm_medium=deal-list&utm_campaign=bf2026) | Connect ChatGPT, Claude, Cursor and other AI apps to 1000+ work apps through one MCP endpoint, with per-person permissions and an audit log. Free plan available. | 50% OFF the first year of yearly plans, new customers (Coupon: `BLACKFRIDAY`) | Nov 25 – Dec 7, 2026 |
 | [**AGNT**](https://agnt.gg/pricing?utm_source=pimjo&utm_medium=github&utm_campaign=bf2026#deal) | Desktop AI agent platform: build agents and workflows that run on your own computer or a dedicated cloud instance. Free app for Windows, macOS and Linux. | 12 months for the price of 6 on the first year of yearly plans (Coupon: `BLACKFRIDAY`, applied at checkout) | Nov 18 – Nov 30, 2026 |
-| [**AI Architectures**](https://ai-architectures.com/pricing?utm_source=pimjo&utm_medium=listing&utm_campaign=bf2026) | AI floor plans, CAD drawings (DXF, DWG, PDF), renders from sketches and virtual staging, in the browser. Describe a house and get a measured plan you can change by chat. | 35% OFF Starter yearly, $228 → $149 a year (Auto-applied, no code) | Nov 24 – Dec 1, 2026 |
+| [**AI Architectures**](https://ai-architectures.com/pricing?utm_source=pimjo&utm_medium=listing&utm_campaign=bf2026) | AI floor plans, CAD drawings (DXF, DWG, PDF), renders from sketches and virtual staging, in the browser. Describe a house and get a measured plan you can change by chat. | 35% OFF Starter yearly, $228 → $149 a year, auto-applied, no code | Nov 24 – Dec 1, 2026 |
 
 ---
 
