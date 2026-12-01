@@ -495,6 +495,7 @@ Deals are **submitted by makers and the community and reviewed** before they go 
 | [**VimNinja**](https://www.vimninja.com/upgrade?ref=pimjo) | Learn Vim by practising it in a real Vim editor in your browser: operators, text objects, registers, macros and search and replace, one short hands-on lesson at a time. The first 13 chapters are free, no sign-up. | 34% OFF Lifetime Pro, one payment ($29 → $19), auto-applied | Nov 25 – Nov 30, 2026 |
 | [**Exploring Java Libraries: A Developer's Guide (Volume 1)**](https://leanpub.com/java-libraries-guide-1/c/BLACKFRIDAY50) ([**Gumroad**](https://solisdynamics.gumroad.com/l/java-libraries-guide-1)) | Practical guide covering 250 Java libraries for Core Systems, NIO, Concurrency, and JVM internals. | 50% OFF ($19.99 → $10.00) (Coupon: `BLACKFRIDAY50`) | Nov 25 – Dec 10, 2026 |
 | [**Exploring Java Libraries: A Developer's Guide (Volume 2)**](https://leanpub.com/java-libraries-guide-2/c/BLACKFRIDAY50) ([**Gumroad**](https://solisdynamics.gumroad.com/l/java-libraries-guide-2)) | Advanced guide covering 200+ Java libraries for Performance, Networking, Data Processing, and Architecture. | 50% OFF ($19.99 → $10.00) (Coupon: `BLACKFRIDAY50`) | Nov 25 – Dec 10, 2026 |
+| [**Modern Security AI Security Certification**](https://www.modernsecurity.io/courses/ai-security-certification) | Hands-on AI security training from instructors who have presented at NorthSec, DEF CON, and Black Hat. | 20% OFF (Coupon: `msec-bf20`) | Ends Jan 4, 2027 |
 
 ---
 
