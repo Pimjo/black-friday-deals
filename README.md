@@ -108,6 +108,7 @@ Deals are **submitted by makers and the community and reviewed** before they go 
 ---
 
 <a id="ui-kits-templates"></a>
+| [Molyin](https://molyin.com/black-friday?utm_source=github_bfcm) | All-in-one AI studio for video (Seedance 2.5, Kling 4.0, Veo 3.1), images (GPT Image 2.6, Seedream 5.5), and music (Suno 6) under one credit pool. | Up to 60% OFF annual plans (from $7.99/mo) & 20% OFF never-expire credit packs (auto-applied at checkout) | Dec 1 – Dec 8, 2026 |
 
 ### 🎨 UI Kits, Templates & Boilerplates
 
