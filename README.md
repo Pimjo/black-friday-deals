@@ -108,6 +108,7 @@ Deals are **submitted by makers and the community and reviewed** before they go 
 ---
 
 <a id="ui-kits-templates"></a>
+| [**MeowChat: Cat Translator & Toy**](https://apps.apple.com/us/app/meowchat-cat-translator-toy/id6469098971) | AI-assisted cat meow translator, interactive cat soundboard, and daily cat mood log for iOS. | **100% OFF** Lifetime Remove Ads IAP ($4.99 → $0.00 FREE, no code needed; excludes VIP) | Dec 14 – Dec 17, 2026 |
 
 ### 🎨 UI Kits, Templates & Boilerplates
 
@@ -475,6 +476,8 @@ Deals are **submitted by makers and the community and reviewed** before they go 
 ---
 
 <a id="books-courses"></a>
+| [**VeloSign: Fill & Sign PDF**](https://apps.apple.com/us/app/velosign-fill-sign-pdf/id6846526528) | Private on-device PDF signer, form filler, scanner, and Wi-Fi transfer app for iOS. | **100% OFF** Lifetime Pro IAP ($49.99 → $0.00 FREE, no code needed) | Dec 14 – Dec 17, 2026 |
+| [**CueLens: Floating Teleprompter**](https://apps.apple.com/us/app/cuelens-floating-teleprompter/id6846530198) | Floating PiP teleprompter over TikTok, Reels, YouTube & Zoom with voice-follow and 4K captions for iOS. | **100% OFF** Lifetime Pro IAP ($69.99 → $0.00 FREE, no code needed) | Dec 14 – Dec 17, 2026 |
 
 ### 📚 Books & Courses
 
